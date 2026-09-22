@@ -23,19 +23,17 @@ Execute – Once the path connects client to server, hit Execute Route and watch
 
 Learn from failure – The terminal log explains exactly why a route failed, teaching you how to improve.
 
-Skills Practiced by the Game
-Strategic Planning & Routing – You learn to think ahead, plan multi‑step paths, and anticipate risks.
+Gameplay Concepts
+Route Planning – Build multi-step paths from client to server while avoiding blocked or unsafe areas.
 
-Logical Reasoning – Understanding the order of operations (encrypt before crossing a sniff zone, authenticate before reaching the server) strengthens logical sequencing.
+Sequence Logic – Apply encryption and authentication in the correct order before entering protected zones or reaching the server.
 
-Problem‑Solving under Constraints – Walls, multiple hackers, and limited paths force you to find creative solutions – like backtracking or taking longer, safer routes.
+Constraint Solving – Work around walls, hacker zones, key placement, and limited path options.
 
-Cybersecurity Intuition – You internalise key security concepts (AES‑256, mTLS, honeypots, zero‑trust architecture) in a practical, visual way.
+Security State Management – Track whether the packet is encrypted, authenticated, or exposed as the route progresses.
 
-Resilience & Trial‑Error Learning – Failing is part of the game; each attempt improves your understanding and builds a growth mindset.
+Risk Avoidance – Compare shorter routes with safer routes and choose paths that satisfy the security rules.
 
-Attention to Detail – Spotting fake keys vs. real keys trains focused observation.
+Cybersecurity Concepts – The game uses simplified representations of AES-256, mTLS, honeypot keys, sniffing zones, and zero-trust network behavior.
 
-Working Memory – You must hold the state of your packet (encrypted? authenticated?) in mind while building the path.
-
-The game turns abstract network-security concepts into a practical puzzle format.
+The game presents these network-security concepts as an interactive routing puzzle.
