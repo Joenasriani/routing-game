@@ -39,5 +39,3 @@ Attention to Detail – Spotting fake keys vs. real keys trains focused observat
 Working Memory – You must hold the state of your packet (encrypted? authenticated?) in mind while building the path.
 
 The game transforms abstract network security into a tangible, addictive puzzle – making you a sharper thinker in both tech and everyday logic.
-
-This response is AI-generated, for reference only.
