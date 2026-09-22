@@ -23,7 +23,7 @@ Execute – Once the path connects client to server, hit Execute Route and watch
 
 Learn from failure – The terminal log explains exactly why a route failed, teaching you how to improve.
 
-Mental & Psychological Skills Improved
+Skills Practiced by the Game
 Strategic Planning & Routing – You learn to think ahead, plan multi‑step paths, and anticipate risks.
 
 Logical Reasoning – Understanding the order of operations (encrypt before crossing a sniff zone, authenticate before reaching the server) strengthens logical sequencing.
@@ -38,4 +38,4 @@ Attention to Detail – Spotting fake keys vs. real keys trains focused observat
 
 Working Memory – You must hold the state of your packet (encrypted? authenticated?) in mind while building the path.
 
-The game transforms abstract network security into a tangible, addictive puzzle – making you a sharper thinker in both tech and everyday logic.
+The game turns abstract network-security concepts into a practical puzzle format.
